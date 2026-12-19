@@ -1,0 +1,42 @@
+{
+  "name": "dsh-sandbox-pty-fix",
+  "version": "0.1.0",
+  "description": "Restores the persistent PowerShell (pwsh) terminal under the restricted-token sandbox on Windows: hosts the ACL runner under DSH's bundled node.exe so the ConPTY child gets valid standard handles.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "powershell",
+    "pwsh",
+    "sandbox",
+    "conpty",
+    "windows"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Answeer511/dsh-sandbox-pty-fix.git"
+  },
+  "homepage": "https://github.com/Answeer511/dsh-sandbox-pty-fix#readme",
+  "bugs": {
+    "url": "https://github.com/Answeer511/dsh-sandbox-pty-fix/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
