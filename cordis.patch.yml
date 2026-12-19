@@ -1,0 +1,4 @@
+# dsh-sandbox-pty-fix — restores the persistent pwsh terminal under the Windows restricted-token sandbox.
+- insert:
+    - id: sandbox-pty-stdio-fix
+      name: dsh-sandbox-pty-fix
