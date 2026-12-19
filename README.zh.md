@@ -1,4 +1,4 @@
-# dsh-sandbox-pty-fix
+<img width="1003" height="663" alt="image" src="https://github.com/user-attachments/assets/ded92f01-7852-4145-8a34-a8b98d99d9c9" /># dsh-sandbox-pty-fix
 
 [English](README.md) | 中文
 
@@ -11,6 +11,7 @@ DeepSeek Harness (DSH) 的 Windows 插件：让 **受限令牌沙箱**（workspa
 ```
 PTY shell exited during startup
 ```
+<img width="1003" height="663" alt="image" src="https://github.com/user-attachments/assets/ad82eb73-ced0-4c74-be3e-5eda775b84fb" />
 
 把沙箱关掉（`danger-full-access`）就正常 —— 说明问题出在沙箱化的 PTY 路径上，不是 PowerShell 安装的问题。
 
