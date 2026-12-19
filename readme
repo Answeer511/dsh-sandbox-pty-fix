@@ -1,0 +1,7 @@
+url: https://github.com/<owner>/dsh-sandbox-pty-fix
+name: <owner>/dsh-sandbox-pty-fix
+category: dev          # 也可考虑 security；只挑最接近的，维护者会改
+description:
+  en: Restores the restricted-sandbox persistent pwsh terminal on Windows by hosting the ACL runner under DSH's bundled node.exe.
+  zh: 在 Windows 受限令牌沙箱下修复持久 pwsh 终端启动失败：把 ACL runner 的宿主换成 DSH 自带的 node.exe。
+  
