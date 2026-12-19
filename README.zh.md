@@ -1,4 +1,4 @@
-<img width="1003" height="663" alt="image" src="https://github.com/user-attachments/assets/ded92f01-7852-4145-8a34-a8b98d99d9c9" /># dsh-sandbox-pty-fix
+# dsh-sandbox-pty-fix
 
 [English](README.md) | 中文
 
